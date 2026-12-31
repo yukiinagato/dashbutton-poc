@@ -1,0 +1,40 @@
+start_pattern : 11 f1 12 f2 13 f3 14 f4 15 f5 16 f6 17 f7 18 f8 (format-5 / 19.5.x)
+declared certs: 7
+image size    : 4096 bytes
+--- entry 0 ---
+  subject_sha1: a86680c456272eafe3a7ce2e49d131dc65bbb1ed
+  start_date  : 2015-05-26 00:00:00
+  expiry_date : 2038-01-17 00:00:00
+  pubkey      : RSA (type=1)
+--- entry 1 ---
+  subject_sha1: d6ffbb8a1f670ced02d2ca2d037b39a4d3c2d032
+  start_date  : 2002-05-21 04:00:00
+  expiry_date : 2022-05-21 04:00:00
+  pubkey      : RSA (type=1)
+--- entry 2 ---
+  subject_sha1: ceb9e48e5ef2609f1b36bfe9966deb88350c4cb3
+  start_date  : 1998-09-01 12:00:00
+  expiry_date : 2028-01-28 12:00:00
+  pubkey      : RSA (type=1)
+--- entry 3 ---
+  subject_sha1: 0653bd6deab9d58f45d451ed03250f655f86593e
+  start_date  : 2006-12-15 08:00:00
+  expiry_date : 2021-12-15 08:00:00
+  pubkey      : RSA (type=1)
+--- entry 4 ---
+  subject_sha1: abe45f13feffa0e058a1022bcddcd681c181349b
+  start_date  : 2004-06-29 17:39:16
+  expiry_date : 2034-06-29 17:39:16
+  pubkey      : RSA (type=1)
+--- entry 5 ---
+  subject_sha1: b91dd5c1079339e777a4e9be1c5f2117110c76a3
+  start_date  : 2009-09-01 00:00:00
+  expiry_date : 2037-12-31 23:59:59
+  pubkey      : RSA (type=1)
+--- entry 6 ---
+  subject_sha1: 06acfb56648b4f71a71594eeee1db5e4343b64c1
+  start_date  : 2026-12-29 00:00:00
+  expiry_date : 2049-12-31 23:59:59
+  pubkey      : ECDSA curve_id=23 (secp256r1) point_sz=32
+  ec_point X  : 77a5e88e27268a2a95ec64adafb9d9f3447f2ca0014d08204694ae9cf86f3101
+  ec_point Y  : 4d5fd2ca13b13921c85c5cd06afd20110d68ec6d2694773461c0eb5609358b29

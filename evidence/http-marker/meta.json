@@ -1,0 +1,14 @@
+{
+  "host": "192.168.0.1",
+  "port": 80,
+  "body_len": 634,
+  "trigger_offset": 337,
+  "stage1_len": 52,
+  "stage2_len": 120,
+  "hex_offset": 392,
+  "pad_after_stage1": 2,
+  "stage1_pc_imm8": 50,
+  "raw_len": 121,
+  "reason": "idle-timeout",
+  "elapsed_s": 8.280550375115126
+}

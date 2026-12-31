@@ -1,0 +1,9 @@
+The MIT License covers the original scripts, documentation, and assembly in
+this repo.
+
+Captured device responses, root-store images, certificates, and firmware
+bytes under `evidence/` and `poc/payloads/` come from a test device and are
+included as research evidence—they are not relicensed as original work.
+
+Vendor and product names are used only to identify the tested hardware. No
+private keys are included.

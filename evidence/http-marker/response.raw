@@ -1,0 +1,8 @@
+HTTP/1.1 406  
+Content-Type: text/html
+Content-Length: 0
+
+HTTP/1.1 200 OK
+Content-Length: 20
+
+DASH_HTTP_OK_417A9C

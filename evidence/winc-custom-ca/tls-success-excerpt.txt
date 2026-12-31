@@ -1,0 +1,43 @@
+Curated excerpt from a local HTTPS responder log recorded on 2026-12-30.
+
+Source log: lab-live1/responder-full-through-success.ndjson
+Source SHA-256: f6da05c1a93367aa620b262c8d8951e83cfe6a8311362a91ba3f201b4a6a799b
+Excerpt prepared: 2026-12-31
+
+Only fields needed to show the successful device provisioning sequence are
+retained below. Lab IP addresses, device identifiers, request bodies and
+unrelated events are omitted. Times are local (UTC+09:00).
+
+Before this sequence, the button's handshake attempts against a leaf with an
+ECDSA key ended during negotiation with:
+
+    [SSL: NO_SHARED_CIPHER] no shared cipher
+
+No certificate verdict was reached in those attempts. The successful sequence
+below uses an RSA-2048 leaf signed by the locally added ECDSA P-256 root CA.
+
+2026-12-30T06:24:33.631+09:00  tls_ok  version=TLSv1.2  cipher=AES128-GCM-SHA256
+2026-12-30T06:24:33.648+09:00  POST /2/b HTTP/1.1  body_len=77
+    User-Agent: Rio/v0.9.0
+    Host: dash-button-na-aws-opf.amazon.com
+    Content-type: binary/rio
+2026-12-30T06:24:33.998+09:00  tls_ok  version=TLSv1.2  cipher=AES128-GCM-SHA256
+2026-12-30T06:24:34.090+09:00  POST /2/d HTTP/1.1  body_len=989
+    User-Agent: Rio/v0.9.0
+    Host: dash-button-na-aws-opf.amazon.com
+    Content-type: binary/rio
+2026-12-30T06:24:43.952+09:00  tls_ok  version=TLSv1.2  cipher=AES128-GCM-SHA256
+2026-12-30T06:24:43.971+09:00  POST /2/f HTTP/1.1  body_len=71
+    User-Agent: Rio/v0.9.0
+    Host: dash-button-na-aws-opf.amazon.com
+    Content-type: binary/rio
+
+Selected device telemetry fields in the POST /2/d body:
+
+    HTTPSCONN = 00000035
+    HTTPSCREDSRECVD = 0000000d
+    REGTOKSENDSUCC = 00000001
+
+This is a curated excerpt, not a third-party timestamp or certificate
+transparency record. The complete unredacted log is intentionally not
+distributed.
